@@ -49,10 +49,17 @@ body {
   border-radius: 1rem;
   border: none;
 }
-.message-container {
+#message {
   color: #ffffc7;
   font-size: 8vmin;
-  height: 30vmin;
+}
+.message-container {
+  height: 100vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4rem;
 }
 .hide {
   display: none;

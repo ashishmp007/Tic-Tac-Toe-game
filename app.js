@@ -1,5 +1,5 @@
 let boxes = document.querySelectorAll(".box");
-let resetButton = document.querySelector("#reset");
+let resetButton = document.querySelector("#reset-game");
 let newGameButton = document.querySelector("#new-game");
 let messageContainer = document.querySelector(".message-container");
 let message = document.querySelector("#message");
@@ -16,6 +16,11 @@ const winpatterns = [
   [0, 4, 8],
   [2, 4, 6],
 ];
+const resetGame = () => {
+  turnO = true;
+  enablebuttons();
+  messageContainer.classList.add("hide");
+};
 boxes.forEach((box) => {
   box.addEventListener("click", () => {
     if (turnO) {
@@ -60,11 +65,6 @@ const checkwin = () => {
       }
     }
   }
-};
-const resetGame = () => {
-  turnO = true;
-  enablebuttons();
-  messageContainer.classList.add("hide");
 };
 newGameButton.addEventListener("click", resetGame);
 resetButton.addEventListener("click", resetGame);
